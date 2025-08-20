@@ -1,9 +1,9 @@
-import ListCourses from './components/lession1/ListCourses'
+import Calculation from "./components/Calculation"
 
 function App() {
   return (
     <>
-      <ListCourses/>
+      <Calculation/>
     </>
   )
 }

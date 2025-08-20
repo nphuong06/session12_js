@@ -1,9 +1,9 @@
 export default function UserInfor() {
     const user = {
-        fullName: "Bùi Thái Sơn",
+        fullName: "Nguyễn Thị Phương",
         gender: "Name",
         birthday: "17/01/2006",
-        email: "sonbui@gmail.com",
+        email: "phuong@gmail.com",
         address: "Hà Nội, Việt Nam",
     };
     const {fullName, gender, birthday, email, address} = user;
